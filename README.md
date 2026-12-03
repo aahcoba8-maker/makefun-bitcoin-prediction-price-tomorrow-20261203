@@ -26,6 +26,13 @@ Live data fetched during the build (Binance US public ticker,
 Target = low + 23.6% of the flush range
 = 50,854.82 + 0.236 × 9,343.09 = 53,059.79 → **$53,060**.
 
+Full Fibonacci ladder of the flush (for reference — the call uses
+the shallowest rung, computed by `retracement_levels` in `main.py`):
+- 23.6% → $53,060 (target)
+- 38.2% → $54,424
+- 50% → $55,526
+- 61.8% → $56,629
+
 Thesis: after a −12.3% capitulation day the bounce is shallow — it
 stalls at the first Fibonacci retracement (23.6%) instead of retracing
 half the flush. Risk is named in the text: the call is void on a close
